@@ -17,3 +17,6 @@
 - OnPause() : 유저가 프래그먼트를 떠난다는 첫 번째 신호를 받는 메소드입니다. 여기서 사용자의 변경사항을 기록을 합니다.
 - OnStop() : 다른 액티비티가 화면을 완전히 가리게 될 경우 호출하는 메소드입니다. 유저가 다시 해당 액티비티를 호출하면 다시 복원될 수 있는 상태입니다.
 - OnDestoryView() : 프래그먼트와 관련된 View를 완전히 제거되는 단계입니다.
+
+※ 이미지 출처 : https://developer.android.com/guide/components/fragments?hl=ko
+※ 설명을 참고한 블로그 : https://developer88.tistory.com/69
