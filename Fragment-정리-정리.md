@@ -6,4 +6,4 @@
 -Fragment : 하나의 Activity에 결합할 수 있는 조각이라고 생각하면 될 것 같습니다. 어떠한 Activity에 결합해 여러개의 화면(프래그먼트)을 보여줄 수 있으며 꼭 액티비티와 결합을 해야합니다.
 
 # 2. Fragment 생명주기
-https://user-images.githubusercontent.com/68115246/117924219-5a511f00-b330-11eb-8f91-c2e5e0cc4e19.PNG
+![fragment 생명주기](https://user-images.githubusercontent.com/68115246/117924219-5a511f00-b330-11eb-8f91-c2e5e0cc4e19.PNG)
