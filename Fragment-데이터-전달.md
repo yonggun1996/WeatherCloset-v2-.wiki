@@ -92,3 +92,35 @@ override fun onCreate(savedInstanceState: Bundle?) {
         }
     }
 ```
+
+그리고 추후에 쓰겠지만 프래그먼트에서 다른 프래그먼트로 이동을 할 때 시간을 담은 ArrayList를 넘겨주어야 했습니다.
+ArrayList를 넘겨줄땐 putSerializable를 이용해서 넘겨주었습니다.
+
+```
+//설정한 시간들을 보내기 위한 메서드 viewConfilmWeather중 일부
+ var bnf3_1 = BottomnavFragment3_1()//BottomnavFragment2 프래그먼트로 넘기기 위해 변수 선언
+        var bundle = Bundle()//프래그먼트는 Bundle로 데이터를 주고 받아야 해서 Bundle 객체 선언
+        bundle.putDouble("latitude",latitude)//bundle로 데이터를 저장하는 방법, "latitude"는 키가 되고 기존에 구했던 위도를 저장한다 마찬가질 아래는 경도를 저정한다
+        bundle.putDouble("longitude",longitude)
+        fragment3_date_time_List = list
+        Log.d(TAG,"${fragment3_date_time_List.get(0)}")
+        //bundle.putParcelableArrayList("datelist",fragment3_date_time_List)
+        bundle.putSerializable("datelist",fragment3_date_time_List)//프래그먼트에서 리스트르 옮기기 위해 사용된 메소드
+
+        bnf3_1.arguments = bundle
+        confilm_weatherFragment = BottomnavFragment3_1.newInstance()
+        supportFragmentManager.beginTransaction().replace(R.id.bottomnav_framelayout, bnf3_1).commit()//fragment3_1으로 교체
+```
+
+받을 때
+```
+//번들로 넘겼던 객체를 가져오는 방법
+            var latitude = it.getDouble("latitude")
+            var longitude = it.getDouble("longitude")
+            var timelist : ArrayList<Long> = it.getSerializable("datelist") as ArrayList<Long>
+            Log.d("Bottomnav3_1","받아온 결과 -> 위도 : ${latitude} / 경도 : ${longitude}")
+
+            this.latitude = latitude
+            this.longitude = longitude
+            this.settingtime_list = timelist
+```
