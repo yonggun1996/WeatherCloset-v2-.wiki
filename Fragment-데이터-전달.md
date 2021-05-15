@@ -56,16 +56,18 @@ R.id.now_search 와 R.id.setting_search를 보게되면 bundle을 이용해 데�
 1. 특정 프래그먼트로 넘기기 위한 프래그먼트 변수를 선언합니다.
 ex) BottomnavFragment3로 위도와 경도를 넘겨야 할 경우
 
-```var bnf3 = BottomnavFragment3()//BottomnavFragment2 프래그먼트로 넘기기 위해 변수 선언
+```
+var bnf3 = BottomnavFragment3()//BottomnavFragment2 프래그먼트로 넘기기 위해 변수 선언
 ```
 
 2. 데이터를 주고 받기 위해 Bundle 객체 선언
-```var bundle = Bundle()//프래그먼트는 Bundle로 데이터를 주고 받아야 해서 Bundle 객체 선언
+```
+var bundle = Bundle()//프래그먼트는 Bundle로 데이터를 주고 받아야 해서 Bundle 객체 선언
 ```
 
 3. 번들 변수에 데이터를 담는다
-```bundle.putDouble("latitude",latitude)//bundle로 데이터를 저장하는 방법, "latitude"는 키가 되고 기존에 구했던 위도를 저장한다 마찬가지로 아래는 경도를 저정한다
-   bundle.putDouble("longitude",longitude)
+```
+bundle.putDouble("latitude",latitude)//bundle로 데이터를 저장하는 방법, "latitude"는 키가 되고 기존에 구했던 위도를 저장한다 마찬가지로 아래는 경도를 저정한다bundle.putDouble("longitude",longitude)
 ```
 
 4. 보낸 데이터를 받는 OnCreate 메서드에 번들 변수를 넘깁니다.
