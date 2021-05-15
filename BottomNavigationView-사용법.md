@@ -77,3 +77,8 @@ title은 바에서 각각 화면의 제목이 되고, icon은 각각 화면을 �
 ```
 
 ### 4. FrameLayout에 각각 화면이 될 xml파일과 xml파일을 연결해주는 Fragment.kt를 선언합니다.
+
+![xml파일들](https://user-images.githubusercontent.com/68115246/118349262-9d0e3380-b58a-11eb-8a08-3c71ffa0e5bf.png)
+
+저는 xml파일을 이렇게 3개를 생성을 했고
+
