@@ -13,3 +13,65 @@
 ```
 implementation "com.android.support:design:28.0.0"
 ```
+
+### 2. BottomNavigation 바에 내용이 될 리소스를 만듭니다.
+이 소스는 res - menu(새로운 폴더를 만들어야함) - item 코드를 작성하는 순서에 따라 만듭니다.
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/store"
+        android:enabled="true"
+        android:title="스토어"
+        android:icon="@drawable/ic_baseline_storefront_24"/>
+
+    <item
+        android:id="@+id/now_search"
+        android:enabled="true"
+        android:title="현재시간으로 확인"
+        android:icon="@drawable/ic_baseline_access_time_24"/>
+
+    <item
+        android:id="@+id/setting_search"
+        android:enabled="true"
+        android:title="시간 설정후 확인"
+        android:icon="@drawable/ic_baseline_more_time_24"/>
+
+</menu>
+```
+
+title은 바에서 각각 화면의 제목이 되고, icon은 각각 화면을 대표하는 이이콘이 됩니다.(아이콘은 이미지를 저장하는 폴더 drawable에 오른쪽 마우스 클릭 후 Vector Set 항목을 클릭해 이미지를 저장 후 코드를 작성했습니다.)
+
+3. layout 폴더에 있는 xml을 작성합니다.
+
+각각의 화면이 될 FrameLayout과 아래 네비게이션 바가 될 BottonNavigationView를 설정합니다.(참고로 저는 LinearLayout을 사용했습니다.)
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/bottomnav_framelayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="9.5"></FrameLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomnavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.5"
+        android:background="#FFF"
+        app:itemIconTint="#FF8200"
+        app:itemTextColor="#FF8200"
+        app:menu="@menu/navigation_action"></com.google.android.material.bottomnavigation.BottomNavigationView>
+
+</LinearLayout>
+```
