@@ -44,7 +44,7 @@ implementation "com.android.support:design:28.0.0"
 
 title은 바에서 각각 화면의 제목이 되고, icon은 각각 화면을 대표하는 이이콘이 됩니다.(아이콘은 이미지를 저장하는 폴더 drawable에 오른쪽 마우스 클릭 후 Vector Set 항목을 클릭해 이미지를 저장 후 코드를 작성했습니다.)
 
-3. layout 폴더에 있는 xml을 작성합니다.
+### 3. layout 폴더에 있는 xml을 작성합니다.
 
 각각의 화면이 될 FrameLayout과 아래 네비게이션 바가 될 BottonNavigationView를 설정합니다.(참고로 저는 LinearLayout을 사용했습니다.)
 
@@ -75,3 +75,5 @@ title은 바에서 각각 화면의 제목이 되고, icon은 각각 화면을 �
 
 </LinearLayout>
 ```
+
+### 4. FrameLayout에 각각 화면이 될 xml파일과 xml파일을 연결해주는 Fragment.kt를 선언합니다.
